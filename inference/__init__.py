@@ -1,0 +1,1 @@
+"""Local multiprocess inference demonstration."""
